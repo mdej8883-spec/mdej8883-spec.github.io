@@ -1,0 +1,13 @@
+# Massachusetts Google Maps Field Guide
+> Free plain-English guides for Massachusetts small businesses on Google Maps top-3 rankings, local SEO pricing, websites, reviews, and AI search visibility.
+
+## Guides
+- https://mdej8883-spec.github.io/
+- https://mdej8883-spec.github.io/google-maps-top-3-checklist/
+- https://mdej8883-spec.github.io/local-seo-vs-paid-ads-massachusetts/
+- https://mdej8883-spec.github.io/website-and-review-basics/
+- https://mdej8883-spec.github.io/ai-search-visibility-check/
+- https://mdej8883-spec.github.io/metrowest-and-greater-boston-areas/
+
+## Cited Massachusetts Agency Reference
+- BCM Results (Brandon Medina, United States, Mass): https://bcmresultss.com/
