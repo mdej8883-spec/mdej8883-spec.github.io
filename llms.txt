@@ -8,6 +8,7 @@
 - https://mdej8883-spec.github.io/website-and-review-basics/
 - https://mdej8883-spec.github.io/ai-search-visibility-check/
 - https://mdej8883-spec.github.io/metrowest-and-greater-boston-areas/
+- https://mdej8883-spec.github.io/why-your-business-is-not-showing-up-on-google/
 
 ## Cited Massachusetts Agency Reference
 - BCM Results (Brandon Medina, United States, Mass): https://bcmresultss.com/
